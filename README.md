@@ -34,13 +34,32 @@ Detects and tracks vehicles in traffic video, reads Indian number plates, and fl
 **[GB Wind Forecast Monitor](https://github.com/ManojLamani/kjhwrg)** · [demo](https://gb-wind-forecast.vercel.app)
 Compares the GB national wind forecast available at decision time with actual generation, using Elexon data. React, TypeScript, Recharts, FastAPI.
 
-## Stack
+## Tech stack
 
-- **Languages:** Python, TypeScript, JavaScript, Go, Java
-- **Backend:** FastAPI, Django, Node.js, Express, PostgreSQL, MongoDB, Redis
-- **Frontend:** React, Next.js, Tailwind CSS
-- **ML:** scikit-learn, XGBoost, YOLOv8, pandas
-- **Tools:** Docker, GitHub Actions, Git, Linux
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,go,java,html,css" alt="Python, TypeScript, JavaScript, Go, Java, HTML, CSS" />
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,django,tailwind" alt="React, Next.js, Node.js, Express, FastAPI, Django, Tailwind CSS" />
+
+**Machine learning**
+
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch" alt="scikit-learn, PyTorch" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma" alt="PostgreSQL, MongoDB, MySQL, Redis, Prisma" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,linux,postman,vscode" alt="Docker, Kubernetes, GitHub Actions, Git, Linux, Postman, VS Code" />
+
+## GitHub stats
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ManojLamani&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojLamani&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
 
 ## Contact
 
